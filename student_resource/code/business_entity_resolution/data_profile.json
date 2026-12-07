@@ -1,0 +1,462 @@
+{
+  "train": {
+    "source1": {
+      "source": "train_source1",
+      "row_count": 2206821,
+      "columns": [
+        "entity_id",
+        "business_name",
+        "business_address",
+        "country"
+      ],
+      "dtypes": {
+        "entity_id": "object",
+        "business_name": "object",
+        "business_address": "object",
+        "country": "object"
+      },
+      "missing_name_pct": 0.0,
+      "missing_name_count": 0,
+      "missing_address_pct": 0.0,
+      "missing_address_count": 0,
+      "missing_country_pct": 0.0,
+      "missing_country_count": 0,
+      "country_distribution": {
+        "US": 1323633,
+        "India": 883188
+      },
+      "unique_names": 1539229,
+      "unique_names_pct": 69.74870186571543,
+      "unique_addresses": 2130606,
+      "unique_addresses_pct": 96.54638958030579,
+      "name_length_stats": {
+        "mean": 24.03440333402664,
+        "median": 24.0,
+        "min": 3,
+        "max": 105,
+        "std": 7.740532632724048
+      },
+      "name_token_stats": {
+        "mean": 3.5476130596908404,
+        "median": 4.0,
+        "min": 1,
+        "max": 16
+      },
+      "name_digit_stats": {
+        "mean": 0.0427769175660373,
+        "median": 0.0,
+        "max": 15,
+        "pct_with_digits": 1.6125005154473335
+      },
+      "address_length_stats": {
+        "mean": 52.06621289175697,
+        "median": 41.0,
+        "min": 11,
+        "max": 256,
+        "std": 25.329724341840343
+      },
+      "address_token_stats": {
+        "mean": 8.031722554751836,
+        "median": 7.0,
+        "min": 2,
+        "max": 43
+      },
+      "address_digit_stats": {
+        "mean": 4.0428145282286145,
+        "median": 4.0,
+        "max": 67,
+        "pct_with_digits": 96.50914143013864
+      },
+      "duplicate_normalized_names": 668017,
+      "duplicate_normalized_addresses": 76215,
+      "duplicate_normalized_name_address": 0
+    },
+    "source2": {
+      "source": "train_source2",
+      "row_count": 5034616,
+      "columns": [
+        "entity_id",
+        "business_name",
+        "business_address",
+        "country"
+      ],
+      "dtypes": {
+        "entity_id": "object",
+        "business_name": "object",
+        "business_address": "object",
+        "country": "object"
+      },
+      "missing_name_pct": 3.972497604583944e-05,
+      "missing_name_count": 2,
+      "missing_address_pct": 3.3561050137686768,
+      "missing_address_count": 168967,
+      "missing_country_pct": 0.0,
+      "missing_country_count": 0,
+      "country_distribution": {
+        "US": 3016817,
+        "India": 2017799
+      },
+      "unique_names": 4402008,
+      "unique_names_pct": 87.4348311767968,
+      "unique_addresses": 4337261,
+      "unique_addresses_pct": 86.14879466477682,
+      "name_length_stats": {
+        "mean": 25.10358410793757,
+        "median": 25.0,
+        "min": 2,
+        "max": 104,
+        "std": 8.89468216337313
+      },
+      "name_token_stats": {
+        "mean": 3.496624567444495,
+        "median": 4.0,
+        "min": 1,
+        "max": 15
+      },
+      "name_digit_stats": {
+        "mean": 0.13018793496383238,
+        "median": 0.0,
+        "max": 16,
+        "pct_with_digits": 5.077569005290177
+      },
+      "address_length_stats": {
+        "mean": 47.831172984323366,
+        "median": 37.0,
+        "min": 8,
+        "max": 249,
+        "std": 23.70466290869037
+      },
+      "address_token_stats": {
+        "mean": 7.538122869117768,
+        "median": 6.0,
+        "min": 2,
+        "max": 46
+      },
+      "address_digit_stats": {
+        "mean": 4.018382542596065,
+        "median": 4.0,
+        "max": 63,
+        "pct_with_digits": 93.79375700959933
+      },
+      "duplicate_normalized_names": 747144,
+      "duplicate_normalized_addresses": 564907,
+      "duplicate_normalized_name_address": 36650
+    },
+    "source3": {
+      "source": "train_source3",
+      "row_count": 5285603,
+      "columns": [
+        "entity_id",
+        "business_name",
+        "business_address",
+        "country"
+      ],
+      "dtypes": {
+        "entity_id": "object",
+        "business_name": "object",
+        "business_address": "object",
+        "country": "object"
+      },
+      "missing_name_pct": 0.00024595112421420983,
+      "missing_name_count": 13,
+      "missing_address_pct": 3.3282106128666875,
+      "missing_address_count": 175916,
+      "missing_country_pct": 0.0,
+      "missing_country_count": 0,
+      "country_distribution": {
+        "US": 3170056,
+        "India": 2115547
+      },
+      "unique_names": 4651608,
+      "unique_names_pct": 88.00524746183169,
+      "unique_addresses": 4632764,
+      "unique_addresses_pct": 87.64873184762457,
+      "name_length_stats": {
+        "mean": 25.202200889588486,
+        "median": 25.0,
+        "min": 2,
+        "max": 123,
+        "std": 9.49356467131711
+      },
+      "name_token_stats": {
+        "mean": 3.525464328485562,
+        "median": 4.0,
+        "min": 1,
+        "max": 18
+      },
+      "name_digit_stats": {
+        "mean": 0.12960180415053002,
+        "median": 0.0,
+        "max": 22,
+        "pct_with_digits": 5.124252921622752
+      },
+      "address_length_stats": {
+        "mean": 48.32271918025507,
+        "median": 42.0,
+        "min": 2,
+        "max": 240,
+        "std": 20.17757956460479
+      },
+      "address_token_stats": {
+        "mean": 7.418873406531555,
+        "median": 6.0,
+        "min": 1,
+        "max": 43
+      },
+      "address_digit_stats": {
+        "mean": 4.030274848537689,
+        "median": 4.0,
+        "max": 68,
+        "pct_with_digits": 93.92545962208644
+      },
+      "duplicate_normalized_names": 706507,
+      "duplicate_normalized_addresses": 477503,
+      "duplicate_normalized_name_address": 24031
+    }
+  },
+  "test": {
+    "source1": {
+      "source": "test_source1",
+      "row_count": 1732544,
+      "columns": [
+        "entity_id",
+        "business_name",
+        "business_address",
+        "country"
+      ],
+      "dtypes": {
+        "entity_id": "object",
+        "business_name": "object",
+        "business_address": "object",
+        "country": "object"
+      },
+      "missing_name_pct": 0.0,
+      "missing_name_count": 0,
+      "missing_address_pct": 0.0,
+      "missing_address_count": 0,
+      "missing_country_pct": 0.0,
+      "missing_country_count": 0,
+      "country_distribution": {
+        "India": 809986,
+        "US": 663106,
+        "France": 259452
+      },
+      "unique_names": 1238867,
+      "unique_names_pct": 71.50565873074508,
+      "unique_addresses": 1677483,
+      "unique_addresses_pct": 96.82195661408888,
+      "name_length_stats": {
+        "mean": 23.83642608788002,
+        "median": 24.0,
+        "min": 3,
+        "max": 92,
+        "std": 7.668639443964572
+      },
+      "name_token_stats": {
+        "mean": 3.5221824092201985,
+        "median": 4.0,
+        "min": 1,
+        "max": 14
+      },
+      "name_digit_stats": {
+        "mean": 0.030209910974843927,
+        "median": 0.0,
+        "max": 12,
+        "pct_with_digits": 1.1663195855343356
+      },
+      "address_length_stats": {
+        "mean": 57.213179578700455,
+        "median": 50.0,
+        "min": 11,
+        "max": 268,
+        "std": 25.025886579574742
+      },
+      "address_token_stats": {
+        "mean": 8.588210169554136,
+        "median": 8.0,
+        "min": 2,
+        "max": 43
+      },
+      "address_digit_stats": {
+        "mean": 3.6932389595877506,
+        "median": 3.0,
+        "max": 53,
+        "pct_with_digits": 95.85361179860368
+      },
+      "duplicate_normalized_names": 494300,
+      "duplicate_normalized_addresses": 57995,
+      "duplicate_normalized_name_address": 0
+    },
+    "source2": {
+      "source": "test_source2",
+      "row_count": 4887273,
+      "columns": [
+        "entity_id",
+        "business_name",
+        "business_address",
+        "country"
+      ],
+      "dtypes": {
+        "entity_id": "object",
+        "business_name": "object",
+        "business_address": "object",
+        "country": "object"
+      },
+      "missing_name_pct": 0.0009412201855717901,
+      "missing_name_count": 46,
+      "missing_address_pct": 2.647856995097266,
+      "missing_address_count": 129408,
+      "missing_country_pct": 0.0,
+      "missing_country_count": 0,
+      "country_distribution": {
+        "India": 2312565,
+        "US": 1871330,
+        "France": 703378
+      },
+      "unique_names": 4311040,
+      "unique_names_pct": 88.20951888711762,
+      "unique_addresses": 4224783,
+      "unique_addresses_pct": 86.44458781001184,
+      "name_length_stats": {
+        "mean": 25.703869290294886,
+        "median": 25.0,
+        "min": 2,
+        "max": 102,
+        "std": 9.12466116301299
+      },
+      "name_token_stats": {
+        "mean": 3.586068336911709,
+        "median": 4.0,
+        "min": 1,
+        "max": 15
+      },
+      "name_digit_stats": {
+        "mean": 0.09855998094625029,
+        "median": 0.0,
+        "max": 18,
+        "pct_with_digits": 3.887869337765567
+      },
+      "address_length_stats": {
+        "mean": 51.78458741473329,
+        "median": 43.0,
+        "min": 5,
+        "max": 269,
+        "std": 24.268148008911236
+      },
+      "address_token_stats": {
+        "mean": 8.010223913456981,
+        "median": 7.0,
+        "min": 1,
+        "max": 43
+      },
+      "address_digit_stats": {
+        "mean": 3.8154468443303875,
+        "median": 3.0,
+        "max": 55,
+        "pct_with_digits": 95.19486156080511
+      },
+      "duplicate_normalized_names": 680150,
+      "duplicate_normalized_addresses": 575591,
+      "duplicate_normalized_name_address": 32012
+    },
+    "source3": {
+      "source": "test_source3",
+      "row_count": 5082316,
+      "columns": [
+        "entity_id",
+        "business_name",
+        "business_address",
+        "country"
+      ],
+      "dtypes": {
+        "entity_id": "object",
+        "business_name": "object",
+        "business_address": "object",
+        "country": "object"
+      },
+      "missing_name_pct": 0.0011608880675660468,
+      "missing_name_count": 59,
+      "missing_address_pct": 2.6778736308407427,
+      "missing_address_count": 136098,
+      "missing_country_pct": 0.0,
+      "missing_country_count": 0,
+      "country_distribution": {
+        "India": 2405000,
+        "US": 1945701,
+        "France": 731615
+      },
+      "unique_names": 4521928,
+      "unique_names_pct": 88.97376707784403,
+      "unique_addresses": 4456435,
+      "unique_addresses_pct": 87.6851222946389,
+      "name_length_stats": {
+        "mean": 25.655469017013505,
+        "median": 25.0,
+        "min": 2,
+        "max": 103,
+        "std": 9.565388995340943
+      },
+      "name_token_stats": {
+        "mean": 3.59623785259187,
+        "median": 4.0,
+        "min": 1,
+        "max": 16
+      },
+      "name_digit_stats": {
+        "mean": 0.09999061440615853,
+        "median": 0.0,
+        "max": 18,
+        "pct_with_digits": 3.9838599268002386
+      },
+      "address_length_stats": {
+        "mean": 50.08159264310631,
+        "median": 44.0,
+        "min": 5,
+        "max": 267,
+        "std": 21.440316939890618
+      },
+      "address_token_stats": {
+        "mean": 7.718922821436499,
+        "median": 7.0,
+        "min": 1,
+        "max": 43
+      },
+      "address_digit_stats": {
+        "mean": 3.7526746698184352,
+        "median": 3.0,
+        "max": 52,
+        "pct_with_digits": 95.03873464533913
+      },
+      "duplicate_normalized_names": 636166,
+      "duplicate_normalized_addresses": 495362,
+      "duplicate_normalized_name_address": 21856
+    }
+  },
+  "ground_truth": {
+    "total_source1_records": 2206821,
+    "records_with_zero_matches": 123247,
+    "records_with_one_match": 119157,
+    "records_with_multiple_matches": 1964417,
+    "singleton_percentage": 5.584820880352326,
+    "s2_only_matches": 143029,
+    "s3_only_matches": 164498,
+    "s2_and_s3_matches": 1776047,
+    "match_count_distribution": {
+      "0": 123247,
+      "1": 119157,
+      "2": 375212,
+      "3": 530841,
+      "4": 484115,
+      "5": 321957,
+      "6": 164868,
+      "7": 63968,
+      "8": 18680,
+      "9": 4205,
+      "10": 534,
+      "11": 37
+    },
+    "max_matches_per_s1": 11,
+    "mean_matches_per_s1": 3.4612526344456573,
+    "median_matches_per_s1": 3.0
+  }
+}
